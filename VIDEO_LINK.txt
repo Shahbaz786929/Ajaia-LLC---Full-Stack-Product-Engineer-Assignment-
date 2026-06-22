@@ -1,0 +1,29 @@
+AI Docs – AI-Native Collaborative Document Editor
+
+Walkthrough Video
+
+Candidate: Mohammad Shahbaz
+
+Assignment: Ajaia Full Stack Product Engineer Assessment
+
+Video Link:
+
+https://drive.google.com/file/d/1HkG9qxiD2D2w62n6qidWReyUViCZdm31/view?usp=drive_link
+
+The video demonstrates:
+
+• Project Overview
+• User Registration
+• User Login
+• Dashboard
+• Rich Text Document Editor
+• Document CRUD Operations
+• Search Functionality
+• File Upload
+• Document Sharing
+• Backend Architecture
+• AI Workflow
+• Project Summary
+
+Note:
+The video has been shared through Google Drive. Please ensure the file permission is set to **Anyone with the link – Viewer** so reviewers can access it without requesting permission. Google recommends changing the sharing setting from "Restricted" to "Anyone with the link" when sharing files publicly.

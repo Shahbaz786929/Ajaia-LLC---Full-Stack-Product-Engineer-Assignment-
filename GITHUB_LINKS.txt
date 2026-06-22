@@ -1,0 +1,36 @@
+AI Docs - AI-Native Collaborative Document Editor
+
+Candidate Name:
+Mohammad Shahbaz
+
+Assignment:
+Ajaia Full Stack Product Engineer Assessment
+
+========================================
+GitHub Repositories
+===================
+
+https://github.com/Shahbaz786929/Ajaia-LLC---Full-Stack-Product-Engineer-Assignment-.git
+
+========================================
+Project Resources
+=================
+
+Walkthrough Video:
+https://drive.google.com/file/d/1HkG9qxiD2D2w62n6qidWReyUViCZdm31/view?usp=drive_link
+
+Live Frontend:
+Not Deployed
+
+Live Backend:
+Not Deployed
+
+========================================
+Notes
+=====
+
+This project was developed as part of the Ajaia Full Stack Product Engineer Assessment.
+
+The source code is organized into separate frontend and backend repositories.
+
+Detailed setup instructions, architecture notes, AI workflow documentation, and submission details are included in the project documentation.
